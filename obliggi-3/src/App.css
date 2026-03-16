@@ -1,42 +1,143 @@
 #root {
-  max-width: 1280px;
+  max-width: 1200px;
   margin: 0 auto;
-  padding: 2rem;
+  padding: 1rem;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
 }
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+form {
+  margin-bottom: 2rem;
+  text-align: center;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+form label, form input, form button, select {
+  margin-bottom: 1rem;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+input[type="search"] {
+  height: 40px;
+  padding: 0 0.8rem;
+  border-radius: 5px;
+  border: 1px solid #444;
+  background-color: #333;
+  color: white;
+  min-width: 250px;
 }
 
-.card {
-  padding: 2em;
+ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
 }
 
-.read-the-docs {
+li article {
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+
+li article:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+li article header {
+  padding: 1rem;
+  order: 2;
+}
+
+li article h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+li article p {
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+figure {
+  margin: 0;
+  order: 1;
+  background-color: #1a1a1a;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+figure img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+figcaption {
+  padding: 2rem;
   color: #888;
+  font-style: italic;
+  text-align: center;
+}
+
+main > article {
+  text-align: left;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 3rem;
+  align-items: start;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  main > article {
+    grid-template-columns: 1fr;
+  }
+}
+
+main > article header h1 {
+  margin-top: 0;
+  font-size: 2.5rem;
+}
+
+aside {
+  background-color: #1a1a1a;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border-left: 4px solid #646cff;
+}
+
+aside ul {
+  display: block;
+}
+
+aside li {
+  margin-bottom: 0.8rem;
+  border-bottom: 1px solid #333;
+  padding-bottom: 0.4rem;
+}
+
+nav a {
+  display: inline-block;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: #444;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #646cff;
 }
